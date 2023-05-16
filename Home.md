@@ -1,4 +1,4 @@
-![](https://img.shields.io/badge/Code%20Coverage-22.5%25-success?style=flat)
+![](https://img.shields.io/badge/Code%20Coverage-27.0%25-success?style=flat)
 
 O UnityFoundation.UI foi desenvolvido com objetivo de consolidar funcionalidades referentes a interface visual com o usuário. 
 
